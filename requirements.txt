@@ -1,0 +1,33 @@
+# ── Smart Search — Python Dependencies ────────────────────────────────────────
+
+# Web framework
+streamlit==1.56.0
+
+# Database
+sqlalchemy
+bcrypt
+
+# LangChain ecosystem
+langchain-community
+langchain-text-splitters
+langchain-huggingface
+langchain-core
+langchain-ollama
+sentence-transformers
+transformers<5.0.0
+
+# Vector store
+faiss-cpu
+
+# PDF processing
+pypdf
+pdf2image
+pytesseract
+
+# Data / visualisation
+pandas
+plotly
+narwhals<1.20.0
+
+# Markdown rendering (used in app.py for chat bubbles)
+markdown
